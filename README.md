@@ -6,6 +6,6 @@ Works with older firmware versions =< 1.23
 Login to your router web ui
 Go to Management > System Settings > Export/Load configuration > select configuration 
 Click Browse 
-Download file 
+Download file (web_full)
 Select the file 
 Upload > Restart
