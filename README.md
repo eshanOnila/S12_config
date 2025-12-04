@@ -9,3 +9,7 @@ Click Browse
 Download file (web_full)
 Select the file 
 Upload > Restart
+
+
+Username "user"
+Password "hFM9ZJ0D"
